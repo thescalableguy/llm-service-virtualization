@@ -12,8 +12,6 @@
 
 **LLM Service Virtualization** is a lightweight Python tool that lets you **mock LLM API calls** during development and testing. Instead of calling real LLM providers (OpenAI, Anthropic, etc.) and getting unpredictable, non-deterministic responses, this tool intercepts those calls and returns pre-defined, consistent outputs — including full support for **Pydantic-typed structured responses**.
 
-Think of it as [WireMock](https://wiremock.org/) or [VCR.py](https://vcrpy.readthedocs.io/) — but purpose-built for LLMs.
-
 ---
 
 ## 🎯 Why Use This?
@@ -128,3 +126,4 @@ This project is open-source. See the repository for license details.
 Built by [@thescalableguy](https://github.com/thescalableguy) to solve the real-world pain of testing LLM-integrated applications reliably and cheaply.
 
 ---
+
